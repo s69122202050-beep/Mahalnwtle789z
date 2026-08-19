@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>แนะนำสำหรับคุณ — มหาเทพเติ้ล789</title>
+<meta name="description" content="ตอบ 3 คำถามให้ระบบตรรกะแนะนำทุเรียนที่เหมาะกับคุณ">
+<link rel="icon" href="images/logo-crest.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@500;700&family=Noto+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <img src="images/logo-crest.svg" alt="โลโก้มหาเทพเติ้ล789">
+      <span>
+        <span class="brand-name">มหาเทพเติ้ล789</span>
+        <span class="brand-sub">Royal Durian Merchant</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="เมนูหลัก">
+      <a href="index.html">หน้าแรก</a>
+      <a href="products.html">สินค้าทั้งหมด</a>
+      <a href="recommend.html" aria-current="page">แนะนำสำหรับคุณ</a>
+    </nav>
+  </div>
+</header>
+<div class="thorn-divider" aria-hidden="true"></div>
+
+<main>
+  <section class="hero" style="padding-bottom:24px;">
+    <div class="container">
+      <p class="eyebrow">Personal Recommendation</p>
+      <h1>ให้เราแนะนำทุเรียน<br><em>ที่ใช่สำหรับคุณ</em></h1>
+      <p class="lede">ตอบ 3 คำถาม ระบบเงื่อนไข if-else จะประมวลผลร่วมกับตรรกะบูลีน AND / OR / NOT เพื่อคัดสินค้าที่เหมาะกับคุณที่สุด</p>
+    </div>
+  </section>
+
+  <section class="section container" style="padding-top:0;">
+    <div class="logic-panel">
+      <h3>วิธีคำนวณคำแนะนำ (if-else + Boolean Logic)</h3>
+      <p style="margin:.2em 0 0; color:var(--cream-dim);">ระบบจะกรองสินค้าเป็นลำดับขั้น (nested if-else) ดังนี้:</p>
+      <ul>
+        <li>รูปแบบ = แช่แข็ง → กรองเซต C หรือ = สด → กรองเซต A</li>
+        <li>ถ้าเลือกสด: รสนิยม = หายาก → A ∩ D, มิเช่นนั้น → A ∩ ¬D (<strong>NOT</strong>)</li>
+        <li>กรองซ้ำด้วยช่วงราคาในงบที่เลือก หากไม่มีผลลัพธ์ (เซตว่าง ∅) ระบบจะผ่อนเงื่อนไขให้อัตโนมัติ</li>
+      </ul>
+    </div>
+
+    <div class="quiz">
+      <div class="quiz-row">
+        <p class="q">1. งบประมาณที่คุณสบายใจ</p>
+        <div class="opt-row" data-field="budget">
+          <button type="button" class="opt" data-value="low">ประหยัด (ไม่เกิน 250 ฿)</button>
+          <button type="button" class="opt" data-value="mid">กลาง ๆ (250–450 ฿)</button>
+          <button type="button" class="opt" data-value="high">ไม่จำกัด (450 ฿ ขึ้นไป)</button>
+        </div>
+      </div>
+
+      <div class="quiz-row">
+        <p class="q">2. รูปแบบที่คุณสะดวก</p>
+        <div class="opt-row" data-field="form">
+          <button type="button" class="opt" data-value="fresh">ผลสด ปอกเอง</button>
+          <button type="button" class="opt" data-value="frozen">แช่แข็ง แกะเนื้อพร้อมทาน</button>
+        </div>
+      </div>
+
+      <div class="quiz-row">
+        <p class="q">3. สไตล์ที่คุณชอบ</p>
+        <div class="opt-row" data-field="taste">
+          <button type="button" class="opt" data-value="classic">รสชาติคลาสสิกที่คุ้นเคย</button>
+          <button type="button" class="opt" data-value="rare">พันธุ์หายาก ไม่ค่อยเจอบ่อย</button>
+        </div>
+      </div>
+
+      <div id="result-wrap" hidden>
+        <div class="result-box" id="result-box"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <img src="images/logo-crest.svg" alt="">
+      <div>
+        <div style="color:var(--cream);font-family:var(--font-display);">มหาเทพเติ้ล789</div>
+        <div>ร้านทุเรียนพรีเมียม ก้านยาว · พวงมณี · หมอนทอง · กระดุม · นกหยิบ · หมอนทองแช่แข็งแกะเนื้อ</div>
+      </div>
+    </div>
+    <div>
+      จัดทำเพื่อการศึกษา วิชาคณิตศาสตร์ดิสครีต<br>
+      สาธิตการประยุกต์ Set Theory · Boolean Logic · เงื่อนไข if-else
+    </div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/recommend.js"></script>
+</body>
+</html>

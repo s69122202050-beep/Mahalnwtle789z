@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>มหาเทพเติ้ล789 — ทุเรียนพรีเมียมส่งตรงถึงบ้าน</title>
+<meta name="description" content="ร้านทุเรียนพรีเมียม มหาเทพเติ้ล789 คัดสรรก้านยาว พวงมณี หมอนทอง กระดุม นกหยิบ และหมอนทองแช่แข็งแกะเนื้อเกรดพรีเมียม">
+<link rel="icon" href="images/logo-crest.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@500;700&family=Noto+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <img src="images/logo-crest.svg" alt="โลโก้มหาเทพเติ้ล789">
+      <span>
+        <span class="brand-name">มหาเทพเติ้ล789</span>
+        <span class="brand-sub">Royal Durian Merchant</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="เมนูหลัก">
+      <a href="index.html" aria-current="page">หน้าแรก</a>
+      <a href="products.html">สินค้าทั้งหมด</a>
+      <a href="recommend.html">แนะนำสำหรับคุณ</a>
+    </nav>
+  </div>
+</header>
+<div class="thorn-divider" aria-hidden="true"></div>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">King of Fruits · คัดเกรดโดยผู้เชี่ยวชาญ</p>
+        <h1>ทุเรียนแท้จากสวน<br><em>ระดับพรีเมียม</em>ถึงมือคุณ</h1>
+        <p class="lede" id="time-greeting">คัดสรรทุเรียนก้านยาว พวงมณี หมอนทอง กระดุม นกหยิบ และหมอนทองแช่แข็งแกะเนื้อ ส่งตรงถึงบ้านภายในวันเดียว</p>
+        <div style="display:flex; gap:14px; flex-wrap:wrap;">
+          <a class="btn" href="products.html">เลือกซื้อสินค้าทั้งหมด</a>
+          <a class="btn ghost" href="recommend.html">ให้เราแนะนำให้คุณ</a>
+        </div>
+        <div class="hero-badges">
+          <span class="pill">คัดผลสดทุกวัน</span>
+          <span class="pill">แช่แข็งรักษาความสด</span>
+          <span class="pill">ส่งฟรีเมื่อครบ 1,000 ฿</span>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="images/durian-monthong.svg" alt="ทุเรียนหมอนทอง">
+      </div>
+    </div>
+  </section>
+
+  <div class="thorn-divider flip" aria-hidden="true"></div>
+
+  <section class="section container">
+    <div class="logic-panel">
+      <h3>วิธีคัดสินค้าขึ้นแสดงในหน้านี้ (Boolean Logic)</h3>
+      <p style="margin:.2em 0 0; color:var(--cream-dim);">
+        ทุกแถวสินค้าด้านล่างคัดกรองด้วยเงื่อนไขตรรกะจากคุณสมบัติของสินค้าแต่ละชิ้น ไม่ใช่การจัดเรียงมือ:
+      </p>
+      <ul>
+        <li><code>แนะนำพิเศษวันนี้</code> = พรีเมียม <strong>AND</strong> (สด <strong>OR</strong> แช่แข็ง)</li>
+        <li><code>พันธุ์หายากประจำฤดูกาล</code> = สมาชิกของเซต D (พันธุ์หายาก/ประจำร้าน)</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Curated by logic</p>
+        <h2>แนะนำพิเศษวันนี้</h2>
+      </div>
+      <p>พรีเมียม AND (สด OR แช่แข็ง)</p>
+    </div>
+    <div class="product-grid" id="featured-grid"></div>
+  </section>
+
+  <section class="section container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Limited harvest</p>
+        <h2>พันธุ์หายากประจำฤดูกาล</h2>
+      </div>
+      <p>สมาชิกเซต D — พันธุ์หายาก ผลผลิตจำกัด</p>
+    </div>
+    <div class="product-grid" id="rare-grid"></div>
+  </section>
+
+  <section class="section container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Universal set U</p>
+        <h2>สินค้าทั้งหมด</h2>
+      </div>
+      <a class="btn ghost" href="products.html">กรองแบบละเอียด →</a>
+    </div>
+    <div class="product-grid" id="all-grid"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <img src="images/logo-crest.svg" alt="">
+      <div>
+        <div style="color:var(--cream);font-family:var(--font-display);">มหาเทพเติ้ล789</div>
+        <div>ร้านทุเรียนพรีเมียม ก้านยาว · พวงมณี · หมอนทอง · กระดุม · นกหยิบ · หมอนทองแช่แข็งแกะเนื้อ</div>
+      </div>
+    </div>
+    <div>
+      จัดทำเพื่อการศึกษา วิชาคณิตศาสตร์ดิสครีต<br>
+      สาธิตการประยุกต์ Set Theory · Boolean Logic · เงื่อนไข if-else
+    </div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/index.js"></script>
+</body>
+</html>

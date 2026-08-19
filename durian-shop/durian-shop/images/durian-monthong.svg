@@ -1,0 +1,11 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ทุเรียนหมอนทอง">
+  <defs>
+    <radialGradient id="durian_monthong" cx="38%" cy="32%" r="75%">
+      <stop offset="0%" stop-color="#C9A227"/>
+      <stop offset="100%" stop-color="#7A5E12"/>
+    </radialGradient>
+  </defs>
+  <path d="M 100.0,22.0 L 109.1,42.7 L 124.1,25.8 L 126.3,48.3 L 145.8,36.9 L 141.0,59.0 L 163.1,54.2 L 151.7,73.7 L 174.2,75.9 L 157.3,90.9 L 178.0,100.0 L 157.3,109.1 L 174.2,124.1 L 151.7,126.3 L 163.1,145.8 L 141.0,141.0 L 145.8,163.1 L 126.3,151.7 L 124.1,174.2 L 109.1,157.3 L 100.0,178.0 L 90.9,157.3 L 75.9,174.2 L 73.7,151.7 L 54.2,163.1 L 59.0,141.0 L 36.9,145.8 L 48.3,126.3 L 25.8,124.1 L 42.7,109.1 L 22.0,100.0 L 42.7,90.9 L 25.8,75.9 L 48.3,73.7 L 36.9,54.2 L 59.0,59.0 L 54.2,36.9 L 73.7,48.3 L 75.9,25.8 L 90.9,42.7 Z" fill="url(#durian_monthong)" stroke="#F3ECD9" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="72" y="86" width="56" height="34" rx="14" fill="#F3ECD9" stroke="#7A5E12" stroke-width="2"/>
+  <path d="M80,92 Q100,84 120,92" fill="none" stroke="#C9A227" stroke-width="2"/>
+</svg>

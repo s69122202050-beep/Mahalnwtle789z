@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>สินค้าทั้งหมด — มหาเทพเติ้ล789</title>
+<meta name="description" content="กรองทุเรียนพรีเมียมด้วยเซตหมวดหมู่ สด พรีเมียม แช่แข็ง พันธุ์หายาก แบบ Union และ Intersection">
+<link rel="icon" href="images/logo-crest.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@500;700&family=Noto+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <img src="images/logo-crest.svg" alt="โลโก้มหาเทพเติ้ล789">
+      <span>
+        <span class="brand-name">มหาเทพเติ้ล789</span>
+        <span class="brand-sub">Royal Durian Merchant</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="เมนูหลัก">
+      <a href="index.html">หน้าแรก</a>
+      <a href="products.html" aria-current="page">สินค้าทั้งหมด</a>
+      <a href="recommend.html">แนะนำสำหรับคุณ</a>
+    </nav>
+  </div>
+</header>
+<div class="thorn-divider" aria-hidden="true"></div>
+
+<main>
+  <section class="hero" style="padding-bottom:24px;">
+    <div class="container">
+      <p class="eyebrow">Product Catalog</p>
+      <h1>สินค้าทั้งหมด</h1>
+      <p class="lede">เลือกหมวดหมู่ที่ต้องการเพื่อกรองสินค้าแบบเรียลไทม์ ระบบจะคำนวณผลลัพธ์ด้วยหลักทฤษฎีเซต (Set Theory)</p>
+    </div>
+  </section>
+
+  <section class="section container" style="padding-top:0;">
+    <div class="logic-panel">
+      <h3>วิธีทำงานของตัวกรอง (Set Theory)</h3>
+      <p style="margin:.2em 0 0; color:var(--cream-dim);">
+        สินค้าแต่ละชิ้นเป็นสมาชิกของเซตหมวดหมู่ได้มากกว่าหนึ่งเซต เมื่อคุณเลือกหลายหมวดพร้อมกัน ระบบจะรวมผลลัพธ์ตามโหมดที่เลือก:
+      </p>
+      <ul>
+        <li><code>Union (∪)</code> — แสดงสินค้าที่อยู่ใน <strong>อย่างน้อยหนึ่งเซต</strong> ที่เลือก</li>
+        <li><code>Intersection (∩)</code> — แสดงสินค้าที่อยู่ใน <strong>ทุกเซต</strong> ที่เลือกพร้อมกัน</li>
+        <li>ตัวกรอง <code>เฉพาะลดราคา</code> เป็นเงื่อนไข Boolean แยกต่างหาก ที่ AND เข้ากับผลลัพธ์เซตข้างต้น</li>
+      </ul>
+    </div>
+
+    <div class="filter-bar">
+      <div class="filter-group">
+        <span class="label">หมวดหมู่ (เซตย่อย)</span>
+        <label class="chip" data-cat="fresh"><input type="checkbox">สด (A)</label>
+        <label class="chip" data-cat="premium"><input type="checkbox">พรีเมียม (B)</label>
+        <label class="chip" data-cat="frozen"><input type="checkbox">แช่แข็ง (C)</label>
+        <label class="chip" data-cat="signature"><input type="checkbox">พันธุ์หายาก (D)</label>
+      </div>
+      <div class="filter-group">
+        <span class="label">เงื่อนไขเพิ่มเติม</span>
+        <label class="chip" id="chip-discount">เฉพาะลดราคา</label>
+      </div>
+      <div class="set-mode" role="group" aria-label="โหมดรวมเซต">
+        <button type="button" data-mode="union" class="active">Union ∪</button>
+        <button type="button" data-mode="intersect">Intersection ∩</button>
+      </div>
+    </div>
+
+    <p class="set-readout" id="set-readout"></p>
+
+    <div class="product-grid" id="product-grid"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <img src="images/logo-crest.svg" alt="">
+      <div>
+        <div style="color:var(--cream);font-family:var(--font-display);">มหาเทพเติ้ล789</div>
+        <div>ร้านทุเรียนพรีเมียม ก้านยาว · พวงมณี · หมอนทอง · กระดุม · นกหยิบ · หมอนทองแช่แข็งแกะเนื้อ</div>
+      </div>
+    </div>
+    <div>
+      จัดทำเพื่อการศึกษา วิชาคณิตศาสตร์ดิสครีต<br>
+      สาธิตการประยุกต์ Set Theory · Boolean Logic · เงื่อนไข if-else
+    </div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/products.js"></script>
+</body>
+</html>
